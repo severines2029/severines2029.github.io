@@ -1,0 +1,76 @@
+
+
+p {
+  color: red;
+  font-size: 40px;
+  font-family: Papyrus;
+  text-align: center;
+}
+p1 {
+  color: red;
+  font-size: 20px;
+  font-family: Papyrus;
+}
+
+ul {
+  color: red;
+  font-size: 20px;
+  font-family: Papyrus;
+}
+
+ol {
+  color: red;
+  font-size: 20px;
+  font-family: Papyrus;
+}
+label {color: red;
+  font-size: 20px;
+  font-family: Papyrus;}
+
+.container {
+  display: flex;
+  justify-content: flex-start;
+}
+img {
+  height: 400px;
+  width: 350px;
+}
+
+
+html {
+  background-color: paleturquoise;
+}
+
+img {
+  height: 400px;
+  width: 400px;
+}
+
+.container1 {
+  display: flex;
+  justify-content: center;
+}
+
+
+.long { width: 1250px; 
+height: 600px;
+}
+
+
+.descriptions ol {
+  height: 400px; 
+}
+
+
+.descriptions ol {
+  display: flex;
+  flex-direction: column;        
+  justify-content: space-between;  
+  height: 100%;                   
+  margin: 0;                      
+  padding-left: 20px;             
+  background-color: black;
+  font-size: 20px;
+}
+
+
